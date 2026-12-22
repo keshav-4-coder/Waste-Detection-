@@ -1,0 +1,9 @@
+# generated at run time (photos, logs, live data)
+IOT_WasteDetection/captures/
+IOT_WasteDetection/live/
+IOT_WasteDetection/events.jsonl
+IOT_WasteDetection/waste_log.csv
+__pycache__/
+venv/
+.venv/
+*.pyc
